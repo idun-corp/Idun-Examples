@@ -42,6 +42,7 @@
     "typescript": "~4.1.2"
   },
   "overrides": {
-    "http-proxy-middleware": "2.0.12"
+    "http-proxy-middleware": "2.0.12",
+    "node-forge": "1.4.5"
   }
 }
