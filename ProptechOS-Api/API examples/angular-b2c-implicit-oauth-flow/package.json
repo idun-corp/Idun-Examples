@@ -43,6 +43,10 @@
   },
   "overrides": {
     "http-proxy-middleware": "2.0.12",
-    "node-forge": "1.4.5"
+    "node-forge": "1.4.5",
+    "compression": "1.8.2",
+    "proxy-addr": "2.0.8",
+    "qs": "6.16.1",
+    "ws@^6": "6.2.4"
   }
 }
